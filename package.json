@@ -1,0 +1,38 @@
+{
+  "name": "fanpulse-hook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "World Cup fan momentum hook demo for OKX Build X X Cup Hackathon.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:xlayer": "hardhat run scripts/deploy.ts --network xlayer",
+    "deploy:xlayer-testnet": "hardhat run scripts/deploy.ts --network xlayerTestnet"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "lucide-react": "^0.561.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "viem": "^2.41.1",
+    "vite": "^7.3.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.3",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.3",
+    "@nomicfoundation/hardhat-verify": "^3.0.7",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@types/node": "^25.0.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@uniswap/v4-core": "^1.0.2",
+    "@uniswap/v4-periphery": "^1.0.3",
+    "dotenv": "^17.4.2",
+    "hardhat": "^3.1.0",
+    "typescript": "^5.9.3"
+  }
+}

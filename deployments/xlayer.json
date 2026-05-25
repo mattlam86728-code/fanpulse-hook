@@ -1,0 +1,27 @@
+{
+  "chainId": "196",
+  "network": "X Layer",
+  "deployer": "0xA49Ab7701d45a4c0383f31FDD03B00E87d5759a8",
+  "poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+  "create2Deployer": "0x6B86F2FFe95103c3A1B993F82F33769a1d33A526",
+  "hook": "0x2E8E1d12B4bF39126AE58aFC93f9bEd63c2980C0",
+  "hookSalt": "0x00000000000000000000000000000000000000000000000000000000000006ad",
+  "tokens": {
+    "BRA": "0x6556f1753812C03C2356De961aDEc1fEDBB6C92a",
+    "ARG": "0x64198D8E039B8b1418Dd34d843C2e1759d31cF0B"
+  },
+  "pool": {
+    "poolId": "0x8eae8862e23cc10357fa3258e9e6ad4d8a935a0dccc441693cf342171dd39852",
+    "currency0": "0x64198D8E039B8b1418Dd34d843C2e1759d31cF0B",
+    "currency1": "0x6556f1753812C03C2356De961aDEc1fEDBB6C92a",
+    "fee": 8388608,
+    "tickSpacing": 60
+  },
+  "transactions": {
+    "create2Deployer": "0x5e61a2d6df2fb03476173116e89a1b6f16e749369827479a35ff1655a1cab66f",
+    "hook": "0x6f27cc85250d8f80f5c8a57557611e2fc0060b45857acc20dcaff716a0b619fa",
+    "BRA": "0x7b0a44d44b6ef83a366af30363e3e34a8d3ac0538dc6b8ed0b6fb90551cf1aa5",
+    "ARG": "0x6872106827fb3d17f6486a250216bca6ae1ae3d7237f92cda0f00096082bc39e",
+    "initializePool": "0xb014b9e2329f85d123aca13d74a3586a0f24d130cc5fccfc39976a7281edce39"
+  }
+}
